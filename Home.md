@@ -1,1 +1,5 @@
-This wiki will be a place for news on what's happening with the project. More as soon as I figure out how to get the settings so spammers won't slobber all over it.
+This wiki will be a place for news on what's happening with the Song ID project. If you're involved in the project, we can add you as a project contributor so you can edit the wiki.
+
+Current work is on exporting reports as CSV text, so it can be imported into a spreadsheet. The Reports page will get an "Export CSV" button or something like that. There will be some options for restricting the export by date range or other criteria; or perhaps these options will apply to the Reports page itself, and the exporting will match what's displayed.
+
+Coming soon will be a page for importing clips. Only users with the Editor role will be able to import clips. The page for doing this will let editors provide a URL (or do we want to upload clips?) and add some metadata, e.g., the creator and venue of the recording.
