@@ -1,0 +1,7 @@
+It's assumed that people will upload recordings of events with multiple songs in them. These might be half an hour or more. These recordings won't be directly available to the user. When a recording is uploaded, the application will slice it into 15-second clips. Users with the CONTRIBUTOR role will be able to see lists of these clips and play individual clips. Clips will be grouped and sequenced with the recording they were made from. 
+
+Users can open a report form on a clip. They'll be able to play it, using the HTML5 MEDIA tag, and identify various information about it. Included in this is whether a clip contains the beginning, end, or middle of a song, a whole song, no song, or the end of one song and the beginning of another. (Two complete songs in a 15-second clip are theoretically possible but rare enough to ignore.)
+
+These reports will allow the delimiting of songs in a recording with no more than 15 seconds of slop on each side. Functionality still to be written will be combine these clips into a song (or rather, determine the boundaries of the song on the original, unsplit recording file). 
+
+There can be inconsistencies. One clip might be reported as having no song, and the next as the middle of a song. This could realistically happen if a song starts a fraction of a second before the end of a clip. Some manual tweaking may be needed to define a consistent set of songs.
